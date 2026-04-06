@@ -1,0 +1,273 @@
+<resources>
+    <string name="app_name">Onedroid Keychain</string>
+
+    <!-- Common -->
+    <string name="common_save">Сохранить</string>
+    <string name="common_cancel">Отмена</string>
+    <string name="common_delete">Удалить</string>
+    <string name="common_edit">Изменить</string>
+    <string name="common_close">Закрыть</string>
+    <string name="common_back">Назад</string>
+    <string name="common_done">Готово</string>
+    <string name="common_or">или</string>
+    <string name="common_remove">Удалить</string>
+    <string name="common_generate">Сгенерировать</string>
+    <string name="common_preview">Предпросмотр</string>
+    <string name="common_use_biometrics">Биометрия</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_passwords">Пароли</string>
+    <string name="nav_authenticator">Аутентификатор</string>
+
+    <!-- Top Bar Actions -->
+    <string name="action_export_csv">Экспорт CSV</string>
+    <string name="action_import_csv">Импорт CSV</string>
+    <string name="action_settings">Настройки</string>
+    <string name="action_add_password">Добавить пароль</string>
+    <string name="action_add_account">Добавить аккаунт</string>
+    <string name="action_scan_qr">Сканировать QR</string>
+    <string name="action_favorite">Избранное</string>
+
+    <!-- Lock Screen -->
+    <string name="lock_title_setup">Создайте хранилище</string>
+    <string name="lock_title_unlock">С возвращением</string>
+    <string name="lock_subtitle_setup">Установите мастер-пароль для защиты хранилища.\nЭтот пароль шифрует все ваши данные.</string>
+    <string name="lock_subtitle_unlock">Введите мастер-пароль для разблокировки.</string>
+    <string name="lock_field_master_password">Мастер-пароль</string>
+    <string name="lock_field_confirm_password">Подтвердите мастер-пароль</string>
+    <string name="lock_toggle_visibility">Показать/скрыть</string>
+    <string name="lock_warning_no_recovery">Если вы забудете этот пароль, данные нельзя будет восстановить. Запишите его и храните в надёжном месте.</string>
+    <string name="lock_button_create_vault">Создать хранилище</string>
+    <string name="lock_button_unlock">Разблокировать</string>
+    <string name="lock_password_strength">Надёжность пароля: %1$s</string>
+    <string name="lock_strength_weak">Слабый</string>
+    <string name="lock_strength_medium">Средний</string>
+    <string name="lock_strength_strong">Сильный</string>
+    <string name="lock_strength_very_strong">Очень сильный</string>
+    <string name="lock_biometric_title">Разблокировать Onedroid Keychain</string>
+    <string name="lock_biometric_subtitle">Пройдите аутентификацию для доступа к паролям</string>
+    <string name="lock_biometric_negative">Использовать пароль</string>
+
+    <!-- Password List -->
+    <string name="pass_list_search_placeholder">Поиск паролей…</string>
+    <string name="pass_list_search_clear">Очистить</string>
+    <string name="pass_list_empty_title">Паролей пока нет</string>
+    <string name="pass_list_empty_subtitle">Нажмите +, чтобы добавить первый пароль</string>
+    <string name="pass_list_empty_search_title">Ничего не найдено</string>
+    <string name="pass_list_no_username">Нет имени пользователя</string>
+    <string name="pass_list_delete_title">Удалить пароль?</string>
+    <string name="pass_list_delete_text">Вы уверены, что хотите удалить \"%1$s\"? Это действие необратимо.</string>
+    <string name="pass_list_import_title">Импорт CSV</string>
+    <string name="pass_list_import_text">Как выполнить импорт?</string>
+    <string name="pass_list_import_merge">Объединить</string>
+    <string name="pass_list_import_replace">Заменить всё</string>
+    <string name="pass_list_detail_username">Имя пользователя</string>
+    <string name="pass_list_detail_password">Пароль</string>
+    <string name="pass_list_detail_url">URL</string>
+    <string name="pass_list_detail_notes">Заметки</string>
+    <string name="pass_list_detail_last_updated">Обновлено: %1$s</string>
+    <string name="pass_list_detail_copy_username">Копировать имя пользователя</string>
+    <string name="pass_list_detail_copy_password">Копировать пароль</string>
+    <string name="pass_list_detail_copy_url">Копировать URL</string>
+    <string name="pass_list_toggle_password">Показать/скрыть пароль</string>
+    <string name="pass_list_copy">Копировать</string>
+
+    <!-- Add/Edit Password -->
+    <string name="add_pass_title_add">Добавить пароль</string>
+    <string name="add_pass_title_edit">Изменить пароль</string>
+    <string name="add_pass_field_title">Название *</string>
+    <string name="add_pass_field_username">Имя пользователя / Email</string>
+    <string name="add_pass_field_password">Пароль *</string>
+    <string name="add_pass_field_url">URL</string>
+    <string name="add_pass_field_category">Категория</string>
+    <string name="add_pass_field_notes">Заметки</string>
+    <string name="add_pass_toggle_password">Показать/скрыть</string>
+    <string name="add_pass_generator_title">Генератор паролей</string>
+    <string name="add_pass_generator_length">Длина: %1$d</string>
+
+    <!-- Authenticator -->
+    <string name="auth_empty_title">Нет аккаунтов аутентификатора</string>
+    <string name="auth_empty_subtitle">Нажмите +, чтобы добавить аккаунт вручную\nили отсканируйте QR-код с сайта</string>
+    <string name="auth_scan_prompt">Отсканируйте QR-код otpauth</string>
+    <string name="auth_remove_title">Удалить аккаунт?</string>
+    <string name="auth_remove_text">Удалить \"%1$s\"?\n\n⚠ Убедитесь, что у вас есть другой способ 2FA перед удалением.</string>
+    <string name="auth_menu_export_qr">Экспортировать QR-код</string>
+    <string name="auth_qr_dialog_title">Экспорт QR-кода</string>
+    <string name="auth_qr_content_desc">QR-код</string>
+    <string name="auth_qr_gen_failed">Ошибка генерации QR-кода</string>
+    <string name="auth_qr_keep_private">⚠ Держите этот QR-код в тайне.</string>
+
+    <!-- Add/Edit TOTP -->
+    <string name="add_totp_title_add">Добавить аккаунт</string>
+    <string name="add_totp_title_edit">Изменить аккаунт</string>
+    <string name="add_totp_field_issuer">Издатель / Название сервиса</string>
+    <string name="add_totp_placeholder_issuer">например: GitHub, Google</string>
+    <string name="add_totp_field_account">Аккаунт / Имя пользователя *</string>
+    <string name="add_totp_placeholder_account">например: user@example.com</string>
+    <string name="add_totp_error_account_required">Требуется имя аккаунта</string>
+    <string name="add_totp_field_secret">Секретный ключ (Base32) *</string>
+    <string name="add_totp_error_invalid_secret">Неверный секретный ключ Base32</string>
+    <string name="add_totp_advanced_settings">Дополнительные настройки</string>
+    <string name="add_totp_label_digits">Цифры</string>
+    <string name="add_totp_label_period">Период</string>
+    <string name="add_totp_period_format">%1$dс</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Настройки</string>
+    <string name="settings_section_security">Безопасность</string>
+    <string name="settings_section_advanced">Дополнительно</string>
+    <string name="settings_section_about">О приложении</string>
+    <string name="settings_biometric_title">Биометрическая разблокировка</string>
+    <string name="settings_biometric_available">Используйте отпечаток пальца или лицо для разблокировки</string>
+    <string name="settings_biometric_unavailable">На устройстве нет зарегистрированных биометрических данных</string>
+    <string name="settings_lock_screen_title">Блокировка при выключении экрана</string>
+    <string name="settings_lock_screen_subtitle">Автоматически блокировать хранилище при отключении экрана</string>
+    <string name="settings_autofill_title">Установить как провайдер автозаполнения</string>
+    <string name="settings_autofill_active">Onedroid Keychain уже установлен как провайдер автозаполнения</string>
+    <string name="settings_autofill_inactive">Откройте настройки системы для включения автозаполнения</string>
+    <string name="settings_change_pwd_title">Изменить мастер-пароль</string>
+    <string name="settings_change_pwd_subtitle">Обновите пароль для разблокировки хранилища</string>
+    <string name="settings_lock_now_title">Заблокировать сейчас</string>
+    <string name="settings_lock_now_subtitle">Заблокировать хранилище и вернуться к экрану входа</string>
+    <string name="settings_show_key_title">Показать ключ шифрования</string>
+    <string name="settings_show_key_subtitle">Просмотр производного ключа базы данных (требует аутентификации)</string>
+    <string name="settings_about_encryption_title">Шифрование</string>
+    <string name="settings_about_encryption_subtitle">AES-256-GCM через SQLCipher + деривация ключа PBKDF2-SHA256</string>
+    <string name="settings_about_binding_title">Привязка к установке</string>
+    <string name="settings_about_binding_subtitle">База данных криптографически привязана к этой установке и подписи приложения</string>
+    <string name="settings_about_version_title">Версия</string>
+    <string name="settings_about_version_subtitle">Onedroid Keychain 1.0.0</string>
+    <string name="settings_reveal_key_title">Раскрыть ключ шифрования</string>
+    <string name="settings_reveal_key_desc">Ключ шифрования получен из вашего мастер-пароля + ID установки + подписи приложения. Он показан только в информационных целях — вы не можете использовать его напрямую для расшифровки базы данных за пределами приложения.</string>
+    <string name="settings_reveal_key_auth_prompt">Пройдите аутентификацию для продолжения:</string>
+    <string name="settings_reveal_key_button">Показать ключ</string>
+    <string name="settings_key_dialog_title">Производный ключ шифрования</string>
+    <string name="settings_key_dialog_desc">Этот ключ уникален для данной установки приложения. Копирование базы данных на другое устройство сделает её безвозвратно нечитаемой.</string>
+    <string name="settings_key_dialog_warning">⚠ Никогда не делитесь этим ключом. Он отображается только в целях прозрачности.</string>
+    <string name="settings_biometric_verify_title">Подтвердите личность</string>
+    <string name="settings_biometric_verify_subtitle">Подтвердите для раскрытия ключа шифрования</string>
+    <string name="settings_key_wrong_password">Неверный пароль</string>
+    <string name="settings_change_pwd_dialog_title">Изменить мастер-пароль</string>
+    <string name="settings_change_pwd_dialog_desc">Введите текущий пароль, затем выберите новый.</string>
+    <string name="settings_change_pwd_current">Текущий пароль</string>
+    <string name="settings_change_pwd_new">Новый пароль</string>
+    <string name="settings_change_pwd_confirm">Подтвердите новый пароль</string>
+    <string name="settings_change_pwd_mismatch_inline">Пароли не совпадают</string>
+    <string name="settings_change_pwd_too_short">Новый пароль должен содержать не менее 8 символов.</string>
+    <string name="settings_change_pwd_mismatch">Пароли не совпадают.</string>
+    <string name="settings_change_pwd_same_as_current">Новый пароль должен отличаться от текущего.</string>
+    <string name="settings_change_pwd_wrong_current">Неверный текущий пароль.</string>
+    <string name="settings_change_pwd_button">Изменить пароль</string>
+    <string name="settings_change_pwd_success_title">Пароль изменён</string>
+    <string name="settings_change_pwd_success_text">Ваш мастер-пароль успешно обновлён.</string>
+    <string name="settings_change_pwd_biometric_reset">Биометрическая разблокировка была отменена и отключена. Вы можете снова включить её в настройках.</string>
+
+    <!-- Messages -->
+    <string name="msg_exported">✓ Экспортировано %1$d записей.</string>
+    <string name="msg_export_failed">Ошибка экспорта: %1$s</string>
+    <string name="msg_imported">✓ Импортировано %1$d записей.</string>
+    <string name="msg_import_failed">Ошибка импорта: %1$s</string>
+    <string name="msg_auth_wrong_password">Неверный пароль. Попробуйте ещё раз.</string>
+    <string name="msg_auth_reenter_password">Введите мастер-пароль для восстановления сессии.</string>
+    <string name="msg_auth_session_expired">Сессия истекла. Введите мастер-пароль.</string>
+    <string name="msg_totp_added">✓ Аккаунт аутентификатора добавлен: %1$s</string>
+    <string name="msg_totp_parse_failed">Не удалось распознать QR-код как запись TOTP.</string>
+
+    <!-- FAB menu -->
+    <string name="fab_menu_open">Открыть меню</string>
+
+    <!-- Settings – Data section -->
+    <string name="settings_section_data">Данные</string>
+    <string name="settings_export_passwords_title">Экспорт паролей</string>
+    <string name="settings_export_passwords_subtitle">Сохранить все пароли в незашифрованный CSV-файл</string>
+
+    <string name="lock_biometric_icon_desc">Биометрическая аутентификация</string>
+    <string name="clip_label_totp">Код TOTP</string>
+
+    <!-- Autofill & Categories -->
+    <string name="autofill_biometric_subtitle">Пройдите аутентификацию для заполнения данных</string>
+    <string name="autofill_dialog_text">Введите мастер-пароль для автозаполнения.</string>
+    <string name="autofill_error_enter_password">Введите пароль</string>
+    <string name="cat_general">Общее</string>
+    <string name="cat_work">Работа</string>
+    <string name="cat_social">Соцсети</string>
+    <string name="cat_banking">Банк</string>
+    <string name="cat_shopping">Покупки</string>
+    <string name="add_totp_digits_label">%1$d цифры</string>
+
+    <!-- Biometric enrolment -->
+    <string name="settings_biometric_enrol_title">Включить биометрическую разблокировку</string>
+    <string name="settings_biometric_enrol_subtitle">Отсканируйте отпечаток пальца для сохранения биометрического доступа</string>
+    <string name="msg_auth_biometric_setup_required">Биометрическую разблокировку необходимо повторно включить в настройках</string>
+    <string name="auth_search_placeholder">Поиск аккаунтов…</string>
+
+    <!-- About screen -->
+    <string name="about_title">О приложении</string>
+    <string name="about_app_name">Onedroid Keychain</string>
+    <string name="about_version">Версия 1.0.0</string>
+    <string name="about_author">автор: DawidGGs</string>
+    <string name="about_description">Onedroid Keychain — локальный офлайн-менеджер паролей и TOTP-аутентификатор. Ваше хранилище никогда не покидает устройство — всё шифруется с помощью AES-256-GCM через SQLCipher, ключи выводятся с помощью PBKDF2-SHA256 и привязаны к конкретной установке.</string>
+    <string name="about_features_title">Функции</string>
+    <string name="about_feature_encryption">Хранилище AES-256-GCM через SQLCipher</string>
+    <string name="about_feature_biometric">Биометрическая разблокировка через Android Keystore</string>
+    <string name="about_feature_totp">TOTP-аутентификатор (RFC 6238)</string>
+    <string name="about_feature_csv">Импорт и экспорт CSV</string>
+    <string name="about_feature_qr">Экспорт QR для TOTP-аккаунтов</string>
+    <string name="about_feature_screenshot">Защита от скриншотов</string>
+    <string name="settings_about_button_title">О Onedroid Keychain</string>
+    <string name="settings_about_button_subtitle">Версия, автор и информация о приложении</string>
+
+    <!-- URL Grouping -->
+    <string name="group_accounts_count">%1$d аккаунтов</string>
+    <string name="group_urls_count">%1$d URL</string>
+
+    <!-- Security Checkup -->
+    <string name="action_security_checkup">Проверка безопасности</string>
+    <string name="security_checkup_title">Проверка безопасности</string>
+    <string name="security_checkup_all_good_title">Всё в порядке!</string>
+    <string name="security_checkup_all_good_subtitle">В вашем хранилище не обнаружено проблем безопасности.</string>
+    <string name="security_checkup_issues_title">Найдено %1$d проблем(а)</string>
+    <string name="security_checkup_issues_breakdown">%1$d группа/групп повторяющихся паролей · %2$d слабых паролей</string>
+    <string name="security_checkup_section_reused">Повторяющиеся пароли</string>
+    <string name="security_checkup_section_reused_desc">Эти аккаунты используют один и тот же пароль. Используйте уникальный пароль для каждого сервиса.</string>
+    <string name="security_checkup_section_weak">Слабые пароли</string>
+    <string name="security_checkup_section_weak_desc">Эти пароли слишком короткие. Рекомендуем обновить их.</string>
+    <string name="security_checkup_reused_in">Пароль используется в %1$d аккаунтах</string>
+    <string name="security_checkup_go_to_service">Перейти на сайт</string>
+    <string name="security_checkup_weak_length">Всего %1$d символов — слишком короткий</string>
+
+    <!-- Autofill save / update bottom sheet -->
+    <string name="autofill_save_title_new">Сохранить пароль?</string>
+    <string name="autofill_save_title_update">Обновить пароль?</string>
+    <string name="autofill_save_field_title">Название</string>
+    <string name="autofill_save_field_username">Имя пользователя</string>
+    <string name="autofill_save_button_save">Сохранить</string>
+    <string name="autofill_save_button_update">Обновить</string>
+
+    <!-- Passkeys -->
+    <string name="passkey_linked_badge">Ключ доступа привязан к этому аккаунту</string>
+    <string name="nav_passkeys">Ключи доступа</string>
+    <string name="passkey_list_empty_title">Нет ключей доступа</string>
+    <string name="passkey_list_empty_subtitle">Ключи доступа создаются автоматически при входе на сайт, который их поддерживает</string>
+    <string name="passkey_requires_android14">Требуется Android 14+</string>
+    <string name="passkey_requires_android14_desc">Функция поставщика ключей доступа доступна на Android 14 (API 34) и выше. На более старых версиях вы можете просматривать эту вкладку, но системная интеграция не будет активна.</string>
+    <string name="passkey_unlock_to_use">Разблокируйте Onedroid Keychain для использования ключей доступа</string>
+    <string name="passkey_delete_title">Удалить ключ доступа?</string>
+    <string name="passkey_delete_text">Удалить ключ доступа для \"%1$s\" на \"%2$s\"? Закрытый ключ также будет удалён из Keystore. Это действие нельзя отменить.</string>
+    <string name="passkey_rp_id">Сайт</string>
+    <string name="passkey_user_handle">Дескриптор пользователя</string>
+    <string name="passkey_last_used">Последнее использование</string>
+    <string name="passkey_sign_count">Количество входов</string>
+    <string name="passkey_created">Создан</string>
+    <string name="passkey_never_used">Никогда</string>
+    <string name="passkey_create_biometric_title">Создать ключ доступа</string>
+    <string name="passkey_create_biometric_subtitle">Пройдите аутентификацию для создания и сохранения ключа доступа</string>
+    <string name="passkey_use_biometric_title">Использовать ключ доступа</string>
+    <string name="passkey_use_biometric_subtitle">Пройдите аутентификацию для входа с ключом доступа</string>
+    <string name="pass_list_bulk_delete_text">Удалить %1$d выбранных паролей? Это действие нельзя отменить.</string>
+    <string name="settings_section_appearance">Внешний вид</string>
+    <string name="settings_theme_title">Тема</string>
+    <string name="settings_theme_system">Системная</string>
+    <string name="settings_theme_light">Светлая</string>
+    <string name="settings_theme_dark">Тёмная</string>
+</resources>

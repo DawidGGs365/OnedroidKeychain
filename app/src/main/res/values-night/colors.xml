@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Splash screen background — dark variant (matches M3 dark surface) -->
+    <color name="splash_bg">#FF1C1B1F</color>
+</resources>

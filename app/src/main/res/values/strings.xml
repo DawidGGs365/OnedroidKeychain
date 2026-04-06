@@ -1,0 +1,291 @@
+<resources>
+    <string name="app_name">Onedroid Keychain</string>
+
+    <!-- Common -->
+    <string name="common_save">Save</string>
+    <string name="common_cancel">Cancel</string>
+    <string name="common_delete">Delete</string>
+    <string name="common_edit">Edit</string>
+    <string name="common_close">Close</string>
+    <string name="common_back">Back</string>
+    <string name="common_done">Done</string>
+    <string name="common_or">or</string>
+    <string name="common_remove">Remove</string>
+    <string name="common_generate">Generate</string>
+    <string name="common_preview">Preview</string>
+    <string name="common_use_biometrics">Use Biometrics</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_passwords">Passwords</string>
+    <string name="nav_authenticator">Authenticator</string>
+
+    <!-- Top Bar Actions -->
+    <string name="action_export_csv">Export CSV</string>
+    <string name="action_import_csv">Import CSV</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_add_password">Add Password</string>
+    <string name="action_add_account">Add Account</string>
+    <string name="action_scan_qr">Scan QR Code</string>
+    <string name="action_favorite">Favorite</string>
+
+    <!-- Lock Screen -->
+    <string name="lock_title_setup">Create Your Vault</string>
+    <string name="lock_title_unlock">Welcome Back</string>
+    <string name="lock_subtitle_setup">Set a master password to protect your vault.\nThis password encrypts all your data.</string>
+    <string name="lock_subtitle_unlock">Enter your master password to unlock.</string>
+    <string name="lock_field_master_password">Master Password</string>
+    <string name="lock_field_confirm_password">Confirm Master Password</string>
+    <string name="lock_toggle_visibility">Toggle visibility</string>
+    <string name="lock_warning_no_recovery">If you forget this password, your data cannot be recovered. Write it down and store it safely.</string>
+    <string name="lock_button_create_vault">Create Vault</string>
+    <string name="lock_button_unlock">Unlock</string>
+    <string name="lock_password_strength">Password strength: %1$s</string>
+    <string name="lock_strength_weak">Weak</string>
+    <string name="lock_strength_medium">Medium</string>
+    <string name="lock_strength_strong">Strong</string>
+    <string name="lock_strength_very_strong">Very Strong</string>
+    <string name="lock_biometric_title">Unlock Onedroid Keychain</string>
+    <string name="lock_biometric_subtitle">Authenticate to access your passwords</string>
+    <string name="lock_biometric_negative">Use Password</string>
+
+    <!-- Password List -->
+    <string name="pass_list_search_placeholder">Search passwords…</string>
+    <string name="pass_list_search_clear">Clear</string>
+    <string name="pass_list_empty_title">No passwords yet</string>
+    <string name="pass_list_empty_subtitle">Tap + to add your first password</string>
+    <string name="pass_list_empty_search_title">No results found</string>
+    <string name="pass_list_no_username">No username</string>
+    <string name="pass_list_delete_title">Delete Password?</string>
+    <string name="pass_list_delete_text">Are you sure you want to delete \"%1$s\"? This cannot be undone.</string>
+    <string name="pass_list_import_title">Import CSV</string>
+    <string name="pass_list_import_text">How would you like to import?</string>
+    <string name="pass_list_import_merge">Merge</string>
+    <string name="pass_list_import_replace">Replace all</string>
+    <string name="pass_list_detail_username">Username</string>
+    <string name="pass_list_detail_password">Password</string>
+    <string name="pass_list_detail_url">URL</string>
+    <string name="pass_list_detail_notes">Notes</string>
+    <string name="pass_list_detail_last_updated">Last updated: %1$s</string>
+    <string name="pass_list_detail_copy_username">Copy username</string>
+    <string name="pass_list_detail_copy_password">Copy password</string>
+    <string name="pass_list_detail_copy_url">Copy URL</string>
+    <string name="pass_list_toggle_password">Toggle password</string>
+    <string name="pass_list_copy">Copy</string>
+
+    <!-- Add/Edit Password -->
+    <string name="add_pass_title_add">Add Password</string>
+    <string name="add_pass_title_edit">Edit Password</string>
+    <string name="add_pass_field_title">Title *</string>
+    <string name="add_pass_field_username">Username / Email</string>
+    <string name="add_pass_field_password">Password *</string>
+    <string name="add_pass_field_url">URL</string>
+    <string name="add_pass_field_category">Category</string>
+    <string name="add_pass_field_notes">Notes</string>
+    <string name="add_pass_toggle_password">Toggle</string>
+    <string name="add_pass_generator_title">Password Generator</string>
+    <string name="add_pass_generator_length">Length: %1$d</string>
+
+    <!-- Authenticator -->
+    <string name="auth_empty_title">No authenticator accounts</string>
+    <string name="auth_empty_subtitle">Tap + to add an account manually\nor scan a QR code from a website</string>
+    <string name="auth_scan_prompt">Scan an otpauth QR code</string>
+    <string name="auth_remove_title">Remove Account?</string>
+    <string name="auth_remove_text">Remove \"%1$s\"?\n\n⚠ Make sure you have another 2FA method before removing.</string>
+    <string name="auth_menu_export_qr">Export QR Code</string>
+    <string name="auth_qr_dialog_title">Export QR Code</string>
+    <string name="auth_qr_content_desc">QR Code</string>
+    <string name="auth_qr_gen_failed">QR generation failed</string>
+    <string name="auth_qr_keep_private">⚠ Keep this QR code private.</string>
+
+    <!-- Add/Edit TOTP -->
+    <string name="add_totp_title_add">Add Account</string>
+    <string name="add_totp_title_edit">Edit Account</string>
+    <string name="add_totp_field_issuer">Issuer / Service name</string>
+    <string name="add_totp_placeholder_issuer">e.g. GitHub, Google</string>
+    <string name="add_totp_field_account">Account / Username *</string>
+    <string name="add_totp_placeholder_account">e.g. user@example.com</string>
+    <string name="add_totp_error_account_required">Account name is required</string>
+    <string name="add_totp_field_secret">Secret Key (Base32) *</string>
+    <string name="add_totp_error_invalid_secret">Invalid Base32 secret key</string>
+    <string name="add_totp_advanced_settings">Advanced Settings</string>
+    <string name="add_totp_label_digits">Digits</string>
+    <string name="add_totp_label_period">Period</string>
+    <string name="add_totp_period_format">%1$ds</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_security">Security</string>
+    <string name="settings_section_advanced">Advanced</string>
+    <string name="settings_section_about">About</string>
+    <string name="settings_biometric_title">Biometric Unlock</string>
+    <string name="settings_biometric_available">Use fingerprint or face to unlock the app</string>
+    <string name="settings_biometric_unavailable">No biometrics enrolled on this device</string>
+    <string name="settings_lock_screen_title">Lock on Screen Off</string>
+    <string name="settings_lock_screen_subtitle">Automatically lock the vault when the screen turns off</string>
+    <string name="settings_autofill_title">Set as Autofill Provider</string>
+    <string name="settings_autofill_active">Onedroid Keychain is already set as your autofill provider</string>
+    <string name="settings_autofill_inactive">Open system settings to enable Onedroid Keychain autofill</string>
+    <string name="settings_change_pwd_title">Change Master Password</string>
+    <string name="settings_change_pwd_subtitle">Update the password used to unlock your vault</string>
+    <string name="settings_lock_now_title">Lock Now</string>
+    <string name="settings_lock_now_subtitle">Lock the vault and return to the unlock screen</string>
+    <string name="settings_show_key_title">Show Encryption Key</string>
+    <string name="settings_show_key_subtitle">View the derived database key (requires authentication)</string>
+    <string name="settings_about_encryption_title">Encryption</string>
+    <string name="settings_about_encryption_subtitle">AES-256-GCM via SQLCipher + PBKDF2-SHA256 key derivation</string>
+    <string name="settings_about_binding_title">Install Binding</string>
+    <string name="settings_about_binding_subtitle">Database is cryptographically tied to this installation and app signature</string>
+    <string name="settings_about_version_title">Version</string>
+    <string name="settings_about_version_subtitle">Onedroid Keychain 1.0.0</string>
+    <!-- Key reveal dialog -->
+    <string name="settings_reveal_key_title">Reveal Encryption Key</string>
+    <string name="settings_reveal_key_desc">The encryption key is derived from your master password + install ID + app signature. It is shown here for informational purposes only — you cannot use it directly to decrypt the database outside this app.</string>
+    <string name="settings_reveal_key_auth_prompt">Authenticate to proceed:</string>
+    <string name="settings_reveal_key_button">Reveal Key</string>
+    <string name="settings_key_dialog_title">Derived Encryption Key</string>
+    <string name="settings_key_dialog_desc">This key is unique to this app installation. Copying the database to another device renders it permanently unreadable.</string>
+    <string name="settings_key_dialog_warning">⚠ Never share this key. It is displayed for transparency only.</string>
+    <string name="settings_biometric_verify_title">Verify Identity</string>
+    <string name="settings_biometric_verify_subtitle">Confirm to reveal the encryption key</string>
+    <string name="settings_key_wrong_password">Incorrect password</string>
+    <!-- Change password dialog -->
+    <string name="settings_change_pwd_dialog_title">Change Master Password</string>
+    <string name="settings_change_pwd_dialog_desc">Enter your current password, then choose a new one.</string>
+    <string name="settings_change_pwd_current">Current Password</string>
+    <string name="settings_change_pwd_new">New Password</string>
+    <string name="settings_change_pwd_confirm">Confirm New Password</string>
+    <string name="settings_change_pwd_mismatch_inline">Passwords do not match</string>
+    <string name="settings_change_pwd_too_short">New password must be at least 8 characters.</string>
+    <string name="settings_change_pwd_mismatch">Passwords do not match.</string>
+    <string name="settings_change_pwd_same_as_current">New password must differ from current password.</string>
+    <string name="settings_change_pwd_wrong_current">Incorrect current password.</string>
+    <string name="settings_change_pwd_button">Change Password</string>
+    <string name="settings_change_pwd_success_title">Password Changed</string>
+    <string name="settings_change_pwd_success_text">Your master password has been updated successfully.</string>
+    <string name="settings_change_pwd_biometric_reset">Biometric unlock was cancelled and has been disabled. You can re-enable it in Settings.</string>
+
+    <!-- Messages -->
+    <string name="msg_exported">✓ Exported %1$d entries successfully.</string>
+    <string name="msg_export_failed">Export failed: %1$s</string>
+    <string name="msg_imported">✓ Imported %1$d entries.</string>
+    <string name="msg_import_failed">Import failed: %1$s</string>
+    <string name="msg_auth_wrong_password">Incorrect password. Please try again.</string>
+    <string name="msg_auth_reenter_password">Please enter your master password to re-establish session.</string>
+    <string name="msg_auth_session_expired">Session expired. Please enter your master password.</string>
+    <string name="msg_totp_added">✓ Authenticator entry added: %1$s</string>
+    <string name="msg_totp_parse_failed">Failed to parse QR code as TOTP entry.</string>
+
+    <!-- FAB menu -->
+    <string name="fab_menu_open">Open menu</string>
+
+    <!-- Settings – Data section -->
+    <string name="settings_section_data">Data</string>
+    <string name="settings_export_passwords_title">Export Passwords</string>
+    <string name="settings_export_passwords_subtitle">Save all passwords to an unencrypted CSV file</string>
+
+    <!-- Password generator charset labels (not translated – standard notation) -->
+    <string name="gen_charset_uppercase" translatable="false">A-Z</string>
+    <string name="gen_charset_lowercase" translatable="false">a-z</string>
+    <string name="gen_charset_digits_label" translatable="false">0-9</string>
+    <string name="gen_charset_symbols" translatable="false">!@#</string>
+
+    <!-- TOTP secret field example placeholder -->
+    <string name="add_totp_secret_placeholder" translatable="false">JBSWY3DPEHPK3PXP</string>
+
+    <!-- Biometric content description (accessibility) -->
+    <string name="lock_biometric_icon_desc">Biometric authentication</string>
+    <string name="clip_label_totp">TOTP code</string>
+
+    <!-- Autofill & Categories -->
+    <string name="autofill_biometric_subtitle">Authenticate to fill your credentials</string>
+    <string name="autofill_dialog_text">Enter your master password to autofill.</string>
+    <string name="autofill_error_enter_password">Enter your password</string>
+    <!-- Autofill save / update bottom sheet -->
+    <string name="autofill_save_title_new">Save password?</string>
+    <string name="autofill_save_title_update">Update password?</string>
+    <string name="autofill_save_field_title">Title</string>
+    <string name="autofill_save_field_username">Username</string>
+    <string name="autofill_save_button_save">Save</string>
+    <string name="autofill_save_button_update">Update</string>
+    <string name="cat_general">General</string>
+    <string name="cat_work">Work</string>
+    <string name="cat_social">Social</string>
+    <string name="cat_banking">Banking</string>
+    <string name="cat_shopping">Shopping</string>
+    <string name="add_totp_digits_label">%1$d digits</string>
+
+    <!-- Biometric enrolment -->
+    <string name="settings_biometric_enrol_title">Enable Biometric Unlock</string>
+    <string name="settings_biometric_enrol_subtitle">Scan your fingerprint to save biometric access</string>
+    <string name="msg_auth_biometric_setup_required">Biometric unlock needs to be re-enabled in Settings</string>
+    <string name="auth_search_placeholder">Search accounts…</string>
+
+    <!-- About screen -->
+    <string name="about_title">About</string>
+    <string name="about_app_name">Onedroid Keychain</string>
+    <string name="about_version">Version 1.0.0</string>
+    <string name="about_author">by DawidGGs</string>
+    <string name="about_description">Onedroid Keychain is a local-first, offline password manager and TOTP authenticator. Your vault never leaves your device — everything is encrypted with AES-256-GCM via SQLCipher, with keys derived using PBKDF2-SHA256 and bound to your specific installation.</string>
+    <string name="about_features_title">Features</string>
+    <string name="about_feature_encryption">AES-256-GCM encrypted vault via SQLCipher</string>
+    <string name="about_feature_biometric">Biometric unlock with Android Keystore</string>
+    <string name="about_feature_totp">TOTP authenticator (RFC 6238)</string>
+    <string name="about_feature_csv">CSV import &amp; export</string>
+    <string name="about_feature_qr">QR code export for TOTP accounts</string>
+    <string name="about_feature_screenshot">Screenshot protection</string>
+    <string name="settings_about_button_title">About Onedroid Keychain</string>
+    <string name="settings_about_button_subtitle">Version, author and app info</string>
+
+    <!-- URL Grouping -->
+    <string name="group_accounts_count">%1$d accounts</string>
+    <string name="group_urls_count">%1$d URLs</string>
+
+    <!-- Security Checkup -->
+    <string name="security_checkup_title">Security Checkup</string>
+    <string name="action_security_checkup">Security Checkup</string>
+    <string name="security_checkup_all_good_title">All good!</string>
+    <string name="security_checkup_all_good_subtitle">No security issues found in your vault.</string>
+    <string name="security_checkup_issues_title">%1$d issue(s) found</string>
+    <string name="security_checkup_issues_breakdown">%1$d reused password group(s) · %2$d weak password(s)</string>
+    <string name="security_checkup_section_reused">Reused Passwords</string>
+    <string name="security_checkup_section_reused_desc">These accounts share the same password. Use a unique password for each service.</string>
+    <string name="security_checkup_section_weak">Weak Passwords</string>
+    <string name="security_checkup_section_weak_desc">These passwords are too short. Consider updating them to something stronger.</string>
+    <string name="security_checkup_reused_in">Password reused in %1$d accounts</string>
+    <string name="security_checkup_go_to_service">Go to service</string>
+    <string name="security_checkup_weak_length">Only %1$d characters — too short</string>
+
+    <string name="passkey_linked_badge">Passkey linked to this account</string>
+
+    <!-- Bottom Navigation - Passkeys -->
+    <string name="nav_passkeys">Passkeys</string>
+
+    <!-- Passkey List -->
+    <string name="passkey_list_empty_title">No passkeys yet</string>
+    <string name="passkey_list_empty_subtitle">Passkeys are created automatically when you sign in to a website that supports them</string>
+    <string name="passkey_requires_android14">Android 14+ required</string>
+    <string name="passkey_requires_android14_desc">Passkey provider functionality is available on Android 14 (API 34) and newer. You can still view this tab on older versions, but the system integration won\'t be active.</string>
+    <string name="passkey_unlock_to_use">Unlock Onedroid Keychain to use passkeys</string>
+    <string name="passkey_delete_title">Delete Passkey?</string>
+    <string name="passkey_delete_text">Remove passkey for \"%1$s\" at \"%2$s\"? The private key will also be deleted from the Keystore. This cannot be undone.</string>
+    <string name="passkey_rp_id">Site</string>
+    <string name="passkey_user_handle">User Handle</string>
+    <string name="passkey_last_used">Last used</string>
+    <string name="passkey_sign_count">Sign count</string>
+    <string name="passkey_created">Created</string>
+    <string name="passkey_never_used">Never</string>
+
+    <!-- Passkey biometric prompts -->
+    <string name="passkey_create_biometric_title">Create Passkey</string>
+    <string name="passkey_create_biometric_subtitle">Authenticate to create and store this passkey</string>
+    <string name="passkey_use_biometric_title">Use Passkey</string>
+    <string name="passkey_use_biometric_subtitle">Authenticate to sign in with your passkey</string>
+    <string name="pass_list_bulk_delete_text">Delete %1$d selected passwords? This cannot be undone.</string>
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_theme_title">Theme</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_security_checkup_title">Security Checkup</string>
+    <string name="settings_security_checkup_subtitle">Show password health badge and checkup screen</string>
+</resources>

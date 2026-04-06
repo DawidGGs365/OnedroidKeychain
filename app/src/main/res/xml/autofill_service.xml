@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Metadata for the Android Autofill framework.
+  settingsActivity points to MainActivity so the system Settings app can deep-link
+  the user directly into Onedroid Keychain when they tap "Settings" next to the autofill
+  provider selection.
+-->
+<autofill-service
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:settingsActivity="com.dawidggs.onedroidkeychain.MainActivity" />

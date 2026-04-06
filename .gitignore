@@ -1,0 +1,90 @@
+# ============================================================
+#  OnedroidKeychain — Root .gitignore
+#  Android + Kotlin + Gradle KTS project
+# ============================================================
+
+
+# ── Gradle ───────────────────────────────────────────────────
+.gradle/
+**/build/
+gradle-app.setting
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+
+# ── Local / sensitive config ──────────────────────────────────
+# Contains local SDK path — never commit
+local.properties
+
+# Signing keystores & key configs
+*.jks
+*.keystore
+keystore.properties
+release.properties
+
+
+# ── Android Studio / IntelliJ IDEA ───────────────────────────
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Captures (profiler, layout inspector)
+captures/
+
+# Navigation editor generated files
+.navigation/
+
+# Lint results
+lint/
+*.sarif
+
+
+# ── OS artifacts ─────────────────────────────────────────────
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+
+# ── Generated / compiled output ───────────────────────────────
+*.class
+*.dex
+*.apk
+*.aab
+*.ap_
+*.so
+gen/
+out/
+
+
+# ── Kotlin ───────────────────────────────────────────────────
+# Kotlin compiler caches (handled by .gradle/ above,
+# but also emitted standalone)
+.kotlin/
+
+
+# ── Testing ──────────────────────────────────────────────────
+test-results/
+jacoco/
+reports/
+OnedroidKeychain*.tar.xz
+
+
+# ── Dependency lock files (optional — delete if you use them) ─
+# *.lockfile
+
+
+# ── Misc ─────────────────────────────────────────────────────
+*.log
+*.tmp
+*.bak
+*.orig

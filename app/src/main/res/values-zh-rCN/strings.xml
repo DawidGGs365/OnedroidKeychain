@@ -1,0 +1,273 @@
+<resources>
+    <string name="app_name">Onedroid Keychain</string>
+
+    <!-- Common -->
+    <string name="common_save">保存</string>
+    <string name="common_cancel">取消</string>
+    <string name="common_delete">删除</string>
+    <string name="common_edit">编辑</string>
+    <string name="common_close">关闭</string>
+    <string name="common_back">返回</string>
+    <string name="common_done">完成</string>
+    <string name="common_or">或</string>
+    <string name="common_remove">移除</string>
+    <string name="common_generate">生成</string>
+    <string name="common_preview">预览</string>
+    <string name="common_use_biometrics">使用生物识别</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_passwords">密码</string>
+    <string name="nav_authenticator">验证器</string>
+
+    <!-- Top Bar Actions -->
+    <string name="action_export_csv">导出 CSV</string>
+    <string name="action_import_csv">导入 CSV</string>
+    <string name="action_settings">设置</string>
+    <string name="action_add_password">添加密码</string>
+    <string name="action_add_account">添加账户</string>
+    <string name="action_scan_qr">扫描二维码</string>
+    <string name="action_favorite">收藏</string>
+
+    <!-- Lock Screen -->
+    <string name="lock_title_setup">创建保险库</string>
+    <string name="lock_title_unlock">欢迎回来</string>
+    <string name="lock_subtitle_setup">设置主密码以保护您的保险库。\n此密码将加密您的所有数据。</string>
+    <string name="lock_subtitle_unlock">输入主密码以解锁。</string>
+    <string name="lock_field_master_password">主密码</string>
+    <string name="lock_field_confirm_password">确认主密码</string>
+    <string name="lock_toggle_visibility">切换可见性</string>
+    <string name="lock_warning_no_recovery">如果您忘记此密码，数据将无法恢复。请记录并妥善保管。</string>
+    <string name="lock_button_create_vault">创建保险库</string>
+    <string name="lock_button_unlock">解锁</string>
+    <string name="lock_password_strength">密码强度：%1$s</string>
+    <string name="lock_strength_weak">弱</string>
+    <string name="lock_strength_medium">中</string>
+    <string name="lock_strength_strong">强</string>
+    <string name="lock_strength_very_strong">非常强</string>
+    <string name="lock_biometric_title">解锁 Onedroid Keychain</string>
+    <string name="lock_biometric_subtitle">验证身份以访问您的密码</string>
+    <string name="lock_biometric_negative">使用密码</string>
+
+    <!-- Password List -->
+    <string name="pass_list_search_placeholder">搜索密码…</string>
+    <string name="pass_list_search_clear">清除</string>
+    <string name="pass_list_empty_title">暂无密码</string>
+    <string name="pass_list_empty_subtitle">点击 + 添加您的第一个密码</string>
+    <string name="pass_list_empty_search_title">未找到结果</string>
+    <string name="pass_list_no_username">无用户名</string>
+    <string name="pass_list_delete_title">删除密码？</string>
+    <string name="pass_list_delete_text">确定要删除"%1$s"吗？此操作无法撤销。</string>
+    <string name="pass_list_import_title">导入 CSV</string>
+    <string name="pass_list_import_text">请选择导入方式：</string>
+    <string name="pass_list_import_merge">合并</string>
+    <string name="pass_list_import_replace">全部替换</string>
+    <string name="pass_list_detail_username">用户名</string>
+    <string name="pass_list_detail_password">密码</string>
+    <string name="pass_list_detail_url">网址</string>
+    <string name="pass_list_detail_notes">备注</string>
+    <string name="pass_list_detail_last_updated">最后更新：%1$s</string>
+    <string name="pass_list_detail_copy_username">复制用户名</string>
+    <string name="pass_list_detail_copy_password">复制密码</string>
+    <string name="pass_list_detail_copy_url">复制网址</string>
+    <string name="pass_list_toggle_password">显示/隐藏密码</string>
+    <string name="pass_list_copy">复制</string>
+
+    <!-- Add/Edit Password -->
+    <string name="add_pass_title_add">添加密码</string>
+    <string name="add_pass_title_edit">编辑密码</string>
+    <string name="add_pass_field_title">标题 *</string>
+    <string name="add_pass_field_username">用户名 / 邮箱</string>
+    <string name="add_pass_field_password">密码 *</string>
+    <string name="add_pass_field_url">网址</string>
+    <string name="add_pass_field_category">分类</string>
+    <string name="add_pass_field_notes">备注</string>
+    <string name="add_pass_toggle_password">切换</string>
+    <string name="add_pass_generator_title">密码生成器</string>
+    <string name="add_pass_generator_length">长度：%1$d</string>
+
+    <!-- Authenticator -->
+    <string name="auth_empty_title">暂无验证器账户</string>
+    <string name="auth_empty_subtitle">点击 + 手动添加账户\n或扫描网站的二维码</string>
+    <string name="auth_scan_prompt">扫描 otpauth 二维码</string>
+    <string name="auth_remove_title">移除账户？</string>
+    <string name="auth_remove_text">移除"%1$s"？\n\n⚠ 移除前请确保您有其他双重验证方式。</string>
+    <string name="auth_menu_export_qr">导出二维码</string>
+    <string name="auth_qr_dialog_title">导出二维码</string>
+    <string name="auth_qr_content_desc">二维码</string>
+    <string name="auth_qr_gen_failed">二维码生成失败</string>
+    <string name="auth_qr_keep_private">⚠ 请妥善保管此二维码。</string>
+
+    <!-- Add/Edit TOTP -->
+    <string name="add_totp_title_add">添加账户</string>
+    <string name="add_totp_title_edit">编辑账户</string>
+    <string name="add_totp_field_issuer">发行方 / 服务名称</string>
+    <string name="add_totp_placeholder_issuer">例如：GitHub、Google</string>
+    <string name="add_totp_field_account">账户 / 用户名 *</string>
+    <string name="add_totp_placeholder_account">例如：user@example.com</string>
+    <string name="add_totp_error_account_required">账户名称不能为空</string>
+    <string name="add_totp_field_secret">密钥（Base32）*</string>
+    <string name="add_totp_error_invalid_secret">无效的 Base32 密钥</string>
+    <string name="add_totp_advanced_settings">高级设置</string>
+    <string name="add_totp_label_digits">位数</string>
+    <string name="add_totp_label_period">周期</string>
+    <string name="add_totp_period_format">%1$d秒</string>
+
+    <!-- Settings -->
+    <string name="settings_title">设置</string>
+    <string name="settings_section_security">安全</string>
+    <string name="settings_section_advanced">高级</string>
+    <string name="settings_section_about">关于</string>
+    <string name="settings_biometric_title">生物识别解锁</string>
+    <string name="settings_biometric_available">使用指纹或面部识别解锁应用</string>
+    <string name="settings_biometric_unavailable">此设备未注册生物识别信息</string>
+    <string name="settings_lock_screen_title">熄屏时锁定</string>
+    <string name="settings_lock_screen_subtitle">屏幕关闭时自动锁定保险库</string>
+    <string name="settings_autofill_title">设为自动填充提供方</string>
+    <string name="settings_autofill_active">Onedroid Keychain 已设为您的自动填充提供方</string>
+    <string name="settings_autofill_inactive">打开系统设置以启用 Onedroid Keychain 自动填充</string>
+    <string name="settings_change_pwd_title">更改主密码</string>
+    <string name="settings_change_pwd_subtitle">更新用于解锁保险库的密码</string>
+    <string name="settings_lock_now_title">立即锁定</string>
+    <string name="settings_lock_now_subtitle">锁定保险库并返回解锁界面</string>
+    <string name="settings_show_key_title">显示加密密钥</string>
+    <string name="settings_show_key_subtitle">查看派生数据库密钥（需要验证）</string>
+    <string name="settings_about_encryption_title">加密</string>
+    <string name="settings_about_encryption_subtitle">通过 SQLCipher 实现 AES-256-GCM + PBKDF2-SHA256 密钥派生</string>
+    <string name="settings_about_binding_title">安装绑定</string>
+    <string name="settings_about_binding_subtitle">数据库通过加密方式绑定到此安装和应用签名</string>
+    <string name="settings_about_version_title">版本</string>
+    <string name="settings_about_version_subtitle">Onedroid Keychain 1.0.0</string>
+    <string name="settings_reveal_key_title">显示加密密钥</string>
+    <string name="settings_reveal_key_desc">加密密钥由您的主密码 + 安装 ID + 应用签名派生。此处仅供参考——您无法在此应用外直接用它解密数据库。</string>
+    <string name="settings_reveal_key_auth_prompt">验证身份以继续：</string>
+    <string name="settings_reveal_key_button">显示密钥</string>
+    <string name="settings_key_dialog_title">派生加密密钥</string>
+    <string name="settings_key_dialog_desc">此密钥对该应用安装是唯一的。将数据库复制到其他设备将使其永久不可读。</string>
+    <string name="settings_key_dialog_warning">⚠ 切勿分享此密钥。仅为透明起见而显示。</string>
+    <string name="settings_biometric_verify_title">验证身份</string>
+    <string name="settings_biometric_verify_subtitle">确认以显示加密密钥</string>
+    <string name="settings_key_wrong_password">密码错误</string>
+    <string name="settings_change_pwd_dialog_title">更改主密码</string>
+    <string name="settings_change_pwd_dialog_desc">输入当前密码，然后选择新密码。</string>
+    <string name="settings_change_pwd_current">当前密码</string>
+    <string name="settings_change_pwd_new">新密码</string>
+    <string name="settings_change_pwd_confirm">确认新密码</string>
+    <string name="settings_change_pwd_mismatch_inline">密码不匹配</string>
+    <string name="settings_change_pwd_too_short">新密码至少需要 8 个字符。</string>
+    <string name="settings_change_pwd_mismatch">密码不匹配。</string>
+    <string name="settings_change_pwd_same_as_current">新密码必须与当前密码不同。</string>
+    <string name="settings_change_pwd_wrong_current">当前密码不正确。</string>
+    <string name="settings_change_pwd_button">更改密码</string>
+    <string name="settings_change_pwd_success_title">密码已更改</string>
+    <string name="settings_change_pwd_success_text">您的主密码已成功更新。</string>
+    <string name="settings_change_pwd_biometric_reset">生物识别解锁已被取消并禁用。您可以在设置中重新启用它。</string>
+
+    <!-- Messages -->
+    <string name="msg_exported">✓ 已成功导出 %1$d 条记录。</string>
+    <string name="msg_export_failed">导出失败：%1$s</string>
+    <string name="msg_imported">✓ 已导入 %1$d 条记录。</string>
+    <string name="msg_import_failed">导入失败：%1$s</string>
+    <string name="msg_auth_wrong_password">密码错误，请重试。</string>
+    <string name="msg_auth_reenter_password">请输入主密码以重新建立会话。</string>
+    <string name="msg_auth_session_expired">会话已过期，请输入主密码。</string>
+    <string name="msg_totp_added">✓ 验证器账户已添加：%1$s</string>
+    <string name="msg_totp_parse_failed">无法将二维码解析为 TOTP 记录。</string>
+
+    <!-- FAB menu -->
+    <string name="fab_menu_open">打开菜单</string>
+
+    <!-- Settings – Data section -->
+    <string name="settings_section_data">数据</string>
+    <string name="settings_export_passwords_title">导出密码</string>
+    <string name="settings_export_passwords_subtitle">将所有密码保存到未加密的 CSV 文件</string>
+
+    <string name="lock_biometric_icon_desc">生物识别认证</string>
+    <string name="clip_label_totp">TOTP 验证码</string>
+
+    <!-- Autofill & Categories -->
+    <string name="autofill_biometric_subtitle">验证以填充您的凭据</string>
+    <string name="autofill_dialog_text">请输入主密码以自动填充。</string>
+    <string name="autofill_error_enter_password">请输入密码</string>
+    <string name="cat_general">常规</string>
+    <string name="cat_work">工作</string>
+    <string name="cat_social">社交</string>
+    <string name="cat_banking">银行</string>
+    <string name="cat_shopping">购物</string>
+    <string name="add_totp_digits_label">%1$d位</string>
+
+    <!-- Biometric enrolment -->
+    <string name="settings_biometric_enrol_title">启用生物识别解锁</string>
+    <string name="settings_biometric_enrol_subtitle">扫描指纹以保存生物识别访问权限</string>
+    <string name="msg_auth_biometric_setup_required">需要在设置中重新启用生物识别解锁</string>
+    <string name="auth_search_placeholder">搜索账户…</string>
+
+    <!-- About screen -->
+    <string name="about_title">关于</string>
+    <string name="about_app_name">Onedroid Keychain</string>
+    <string name="about_version">版本 1.0.0</string>
+    <string name="about_author">作者：DawidGGs</string>
+    <string name="about_description">Onedroid Keychain 是一款本地优先的离线密码管理器和 TOTP 身份验证器。您的密码库永远不会离开设备——所有内容均通过 SQLCipher 使用 AES-256-GCM 加密，密钥通过 PBKDF2-SHA256 推导并绑定到您的特定安装。</string>
+    <string name="about_features_title">功能</string>
+    <string name="about_feature_encryption">通过 SQLCipher 实现 AES-256-GCM 加密密码库</string>
+    <string name="about_feature_biometric">通过 Android Keystore 实现生物识别解锁</string>
+    <string name="about_feature_totp">TOTP 身份验证器（RFC 6238）</string>
+    <string name="about_feature_csv">CSV 导入与导出</string>
+    <string name="about_feature_qr">TOTP 账户二维码导出</string>
+    <string name="about_feature_screenshot">截图保护</string>
+    <string name="settings_about_button_title">关于 Onedroid Keychain</string>
+    <string name="settings_about_button_subtitle">版本、作者及应用信息</string>
+
+    <!-- URL Grouping -->
+    <string name="group_accounts_count">%1$d 个账户</string>
+    <string name="group_urls_count">%1$d 个网址</string>
+
+    <!-- Security Checkup -->
+    <string name="action_security_checkup">安全检查</string>
+    <string name="security_checkup_title">安全检查</string>
+    <string name="security_checkup_all_good_title">一切正常！</string>
+    <string name="security_checkup_all_good_subtitle">您的密码库中未发现安全问题。</string>
+    <string name="security_checkup_issues_title">发现 %1$d 个问题</string>
+    <string name="security_checkup_issues_breakdown">%1$d 组重复密码 · %2$d 个弱密码</string>
+    <string name="security_checkup_section_reused">重复使用的密码</string>
+    <string name="security_checkup_section_reused_desc">这些账户使用了相同的密码。请为每个服务使用唯一密码。</string>
+    <string name="security_checkup_section_weak">弱密码</string>
+    <string name="security_checkup_section_weak_desc">这些密码太短，建议更新为更强的密码。</string>
+    <string name="security_checkup_reused_in">密码在 %1$d 个账户中重复使用</string>
+    <string name="security_checkup_go_to_service">前往服务</string>
+    <string name="security_checkup_weak_length">仅 %1$d 个字符 — 太短了</string>
+
+    <!-- Autofill save / update bottom sheet -->
+    <string name="autofill_save_title_new">保存密码？</string>
+    <string name="autofill_save_title_update">更新密码？</string>
+    <string name="autofill_save_field_title">标题</string>
+    <string name="autofill_save_field_username">用户名</string>
+    <string name="autofill_save_button_save">保存</string>
+    <string name="autofill_save_button_update">更新</string>
+
+    <!-- Passkeys -->
+    <string name="passkey_linked_badge">通行密钥已关联此账户</string>
+    <string name="nav_passkeys">通行密钥</string>
+    <string name="passkey_list_empty_title">暂无通行密钥</string>
+    <string name="passkey_list_empty_subtitle">当您登录支持通行密钥的网站时，通行密钥将自动创建</string>
+    <string name="passkey_requires_android14">需要 Android 14+</string>
+    <string name="passkey_requires_android14_desc">通行密钥提供商功能适用于 Android 14（API 34）及更高版本。在旧版本上您仍可查看此选项卡，但系统集成不会处于活动状态。</string>
+    <string name="passkey_unlock_to_use">解锁 Onedroid Keychain 以使用通行密钥</string>
+    <string name="passkey_delete_title">删除通行密钥？</string>
+    <string name="passkey_delete_text">删除 \"%2$s\" 中 \"%1$s\" 的通行密钥？私钥也将从 Keystore 中删除，此操作无法撤销。</string>
+    <string name="passkey_rp_id">网站</string>
+    <string name="passkey_user_handle">用户句柄</string>
+    <string name="passkey_last_used">最后使用</string>
+    <string name="passkey_sign_count">登录次数</string>
+    <string name="passkey_created">创建时间</string>
+    <string name="passkey_never_used">从未使用</string>
+    <string name="passkey_create_biometric_title">创建通行密钥</string>
+    <string name="passkey_create_biometric_subtitle">通过身份验证创建并存储此通行密钥</string>
+    <string name="passkey_use_biometric_title">使用通行密钥</string>
+    <string name="passkey_use_biometric_subtitle">通过身份验证以通行密钥登录</string>
+    <string name="pass_list_bulk_delete_text">删除选定的 %1$d 个密码？此操作无法撤销。</string>
+    <string name="settings_section_appearance">外观</string>
+    <string name="settings_theme_title">主题</string>
+    <string name="settings_theme_system">跟随系统</string>
+    <string name="settings_theme_light">浅色</string>
+    <string name="settings_theme_dark">深色</string>
+</resources>

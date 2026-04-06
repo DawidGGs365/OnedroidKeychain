@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!--
+        DayNight parent: Android automatically picks light/dark resources
+        based on the night mode set via AppCompatDelegate.setDefaultNightMode().
+        This makes the splash screen background (windowBackground /
+        windowSplashScreenBackground) follow the user's chosen theme instead
+        of always being white.
+    -->
+    <style name="Theme.App" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <!-- Pre-Android 12 splash window background -->
+        <item name="android:windowBackground">@color/splash_bg</item>
+        <!-- Android 12+ SplashScreen API background -->
+        <item name="android:windowSplashScreenBackground" tools:targetApi="31">@color/splash_bg</item>
+    </style>
+</resources>

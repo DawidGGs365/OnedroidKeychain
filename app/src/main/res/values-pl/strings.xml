@@ -1,0 +1,259 @@
+<resources>
+    <string name="app_name">Onedroid Keychain</string>
+    <string name="common_save">Zapisz</string>
+    <string name="common_cancel">Anuluj</string>
+    <string name="common_delete">Usuń</string>
+    <string name="common_edit">Edytuj</string>
+    <string name="common_close">Zamknij</string>
+    <string name="common_back">Wstecz</string>
+    <string name="common_done">Gotowe</string>
+    <string name="common_or">lub</string>
+    <string name="common_remove">Usuń</string>
+    <string name="common_generate">Generuj</string>
+    <string name="common_preview">Podgląd</string>
+    <string name="common_use_biometrics">Użyj biometrii</string>
+    <string name="nav_passwords">Hasła</string>
+    <string name="nav_authenticator">Uwierzytelniacz</string>
+    <string name="action_export_csv">Eksportuj CSV</string>
+    <string name="action_import_csv">Importuj CSV</string>
+    <string name="action_settings">Ustawienia</string>
+    <string name="action_add_password">Dodaj hasło</string>
+    <string name="action_add_account">Dodaj konto</string>
+    <string name="action_scan_qr">Skanuj kod QR</string>
+    <string name="action_favorite">Ulubione</string>
+    <string name="lock_title_setup">Utwórz swój skarbiec</string>
+    <string name="lock_title_unlock">Witaj z powrotem</string>
+    <string name="lock_subtitle_setup">Ustaw hasło główne, aby chronić swój skarbiec.\nTo hasło szyfruje wszystkie Twoje dane.</string>
+    <string name="lock_subtitle_unlock">Wprowadź hasło główne, aby odblokować.</string>
+    <string name="lock_field_master_password">Hasło główne</string>
+    <string name="lock_field_confirm_password">Potwierdź hasło główne</string>
+    <string name="lock_toggle_visibility">Przełącz widoczność</string>
+    <string name="lock_warning_no_recovery">Jeśli zapomnisz tego hasła, Twoje dane nie będą możliwe do odzyskania. Zapisz je i przechowuj w bezpiecznym miejscu.</string>
+    <string name="lock_button_create_vault">Utwórz skarbiec</string>
+    <string name="lock_button_unlock">Odblokuj</string>
+    <string name="lock_password_strength">Siła hasła: %1$s</string>
+    <string name="lock_strength_weak">Słabe</string>
+    <string name="lock_strength_medium">Średnie</string>
+    <string name="lock_strength_strong">Silne</string>
+    <string name="lock_strength_very_strong">Bardzo silne</string>
+    <string name="lock_biometric_title">Odblokuj Onedroid Keychain</string>
+    <string name="lock_biometric_subtitle">Uwierzytelnij się, aby uzyskać dostęp do haseł</string>
+    <string name="lock_biometric_negative">Użyj hasła</string>
+    <string name="pass_list_search_placeholder">Szukaj haseł…</string>
+    <string name="pass_list_search_clear">Wyczyść</string>
+    <string name="pass_list_empty_title">Brak haseł</string>
+    <string name="pass_list_empty_subtitle">Dotknij +, aby dodać pierwsze hasło</string>
+    <string name="pass_list_empty_search_title">Brak wyników</string>
+    <string name="pass_list_no_username">Brak nazwy użytkownika</string>
+    <string name="pass_list_delete_title">Usunąć hasło?</string>
+    <string name="pass_list_delete_text">Czy na pewno chcesz usunąć \"%1$s\"? Tej operacji nie można cofnąć.</string>
+    <string name="pass_list_import_title">Importuj CSV</string>
+    <string name="pass_list_import_text">Jak chcesz importować?</string>
+    <string name="pass_list_import_merge">Scal</string>
+    <string name="pass_list_import_replace">Zamień</string>
+    <string name="pass_list_detail_username">Nazwa użytkownika</string>
+    <string name="pass_list_detail_password">Hasło</string>
+    <string name="pass_list_detail_url">URL</string>
+    <string name="pass_list_detail_notes">Notatki</string>
+    <string name="pass_list_detail_last_updated">Ostatnia aktualizacja: %1$s</string>
+    <string name="pass_list_detail_copy_username">Kopiuj nazwę użytkownika</string>
+    <string name="pass_list_detail_copy_password">Kopiuj hasło</string>
+    <string name="pass_list_detail_copy_url">Kopiuj URL</string>
+    <string name="pass_list_toggle_password">Przełącz hasło</string>
+    <string name="pass_list_copy">Kopiuj</string>
+    <string name="add_pass_title_add">Dodaj hasło</string>
+    <string name="add_pass_title_edit">Edytuj hasło</string>
+    <string name="add_pass_field_title">Tytuł *</string>
+    <string name="add_pass_field_username">Nazwa użytkownika / E-mail</string>
+    <string name="add_pass_field_password">Hasło *</string>
+    <string name="add_pass_field_url">URL</string>
+    <string name="add_pass_field_category">Kategoria</string>
+    <string name="add_pass_field_notes">Notatki</string>
+    <string name="add_pass_toggle_password">Przełącz</string>
+    <string name="add_pass_generator_title">Generator haseł</string>
+    <string name="add_pass_generator_length">Długość: %1$d</string>
+    <string name="auth_empty_title">Brak kont uwierzytelniających</string>
+    <string name="auth_empty_subtitle">Dotknij +, aby dodać konto ręcznie\nlub zeskanuj kod QR ze strony</string>
+    <string name="auth_scan_prompt">Zeskanuj kod QR otpauth</string>
+    <string name="auth_remove_title">Usunąć konto?</string>
+    <string name="auth_remove_text">Usunąć \"%1$s\"?\n\n⚠ Upewnij się, że masz inną metodę 2FA przed usunięciem.</string>
+    <string name="auth_menu_export_qr">Eksportuj kod QR</string>
+    <string name="auth_qr_dialog_title">Eksportuj kod QR</string>
+    <string name="auth_qr_content_desc">Kod QR</string>
+    <string name="auth_qr_gen_failed">Generowanie kodu QR nie powiodło się</string>
+    <string name="auth_qr_keep_private">⚠ Chroń ten kod QR.</string>
+    <string name="add_totp_title_add">Dodaj konto</string>
+    <string name="add_totp_title_edit">Edytuj konto</string>
+    <string name="add_totp_field_issuer">Wystawca / Nazwa usługi</string>
+    <string name="add_totp_placeholder_issuer">np. GitHub, Google</string>
+    <string name="add_totp_field_account">Konto / Nazwa użytkownika *</string>
+    <string name="add_totp_placeholder_account">np. user@example.com</string>
+    <string name="add_totp_error_account_required">Nazwa konta jest wymagana</string>
+    <string name="add_totp_field_secret">Klucz tajny (Base32) *</string>
+    <string name="add_totp_error_invalid_secret">Nieprawidłowy klucz Base32</string>
+    <string name="add_totp_advanced_settings">Ustawienia zaawansowane</string>
+    <string name="add_totp_label_digits">Cyfry</string>
+    <string name="add_totp_label_period">Okres</string>
+    <string name="add_totp_period_format">%1$ds</string>
+    <string name="settings_title">Ustawienia</string>
+    <string name="settings_section_security">Bezpieczeństwo</string>
+    <string name="settings_section_advanced">Zaawansowane</string>
+    <string name="settings_section_about">O aplikacji</string>
+    <string name="settings_biometric_title">Odblokowanie biometryczne</string>
+    <string name="settings_biometric_available">Użyj odcisku palca lub twarzy, aby odblokować</string>
+    <string name="settings_biometric_unavailable">Brak zarejestrowanej biometrii na tym urządzeniu</string>
+    <string name="settings_lock_screen_title">Blokuj przy wyłączeniu ekranu</string>
+    <string name="settings_lock_screen_subtitle">Automatycznie blokuj skarbiec po wyłączeniu ekranu</string>
+    <string name="settings_autofill_title">Ustaw jako dostawcę autouzupełniania</string>
+    <string name="settings_autofill_active">Onedroid Keychain jest już ustawiony jako dostawca autouzupełniania</string>
+    <string name="settings_autofill_inactive">Otwórz ustawienia systemu, aby włączyć autouzupełnianie</string>
+    <string name="settings_change_pwd_title">Zmień hasło główne</string>
+    <string name="settings_change_pwd_subtitle">Zaktualizuj hasło używane do odblokowywania skarbca</string>
+    <string name="settings_lock_now_title">Zablokuj teraz</string>
+    <string name="settings_lock_now_subtitle">Zablokuj skarbiec i wróć do ekranu logowania</string>
+    <string name="settings_show_key_title">Pokaż klucz szyfrowania</string>
+    <string name="settings_show_key_subtitle">Wyświetl pochodny klucz bazy danych (wymaga uwierzytelnienia)</string>
+    <string name="settings_about_encryption_title">Szyfrowanie</string>
+    <string name="settings_about_encryption_subtitle">AES-256-GCM przez SQLCipher + pochodna klucza PBKDF2-SHA256</string>
+    <string name="settings_about_binding_title">Powiązanie z instalacją</string>
+    <string name="settings_about_binding_subtitle">Baza danych jest kryptograficznie powiązana z tą instalacją i sygnaturą aplikacji</string>
+    <string name="settings_about_version_title">Wersja</string>
+    <string name="settings_about_version_subtitle">Onedroid Keychain 1.0.0</string>
+    <string name="settings_reveal_key_title">Ujawnij klucz szyfrowania</string>
+    <string name="settings_reveal_key_desc">Klucz szyfrowania pochodzi z hasła głównego + identyfikatora instalacji + sygnatury aplikacji. Jest wyświetlany wyłącznie w celach informacyjnych.</string>
+    <string name="settings_reveal_key_auth_prompt">Uwierzytelnij się, aby kontynuować:</string>
+    <string name="settings_reveal_key_button">Ujawnij klucz</string>
+    <string name="settings_key_dialog_title">Pochodny klucz szyfrowania</string>
+    <string name="settings_key_dialog_desc">Ten klucz jest unikalny dla tej instalacji. Skopiowanie bazy danych na inne urządzenie uniemożliwi jej odczytanie.</string>
+    <string name="settings_key_dialog_warning">⚠ Nigdy nie udostępniaj tego klucza. Jest wyświetlany wyłącznie dla przejrzystości.</string>
+    <string name="settings_biometric_verify_title">Zweryfikuj tożsamość</string>
+    <string name="settings_biometric_verify_subtitle">Potwierdź, aby ujawnić klucz szyfrowania</string>
+    <string name="settings_key_wrong_password">Nieprawidłowe hasło</string>
+    <string name="settings_change_pwd_dialog_title">Zmień hasło główne</string>
+    <string name="settings_change_pwd_dialog_desc">Wprowadź aktualne hasło, a następnie wybierz nowe.</string>
+    <string name="settings_change_pwd_current">Aktualne hasło</string>
+    <string name="settings_change_pwd_new">Nowe hasło</string>
+    <string name="settings_change_pwd_confirm">Potwierdź nowe hasło</string>
+    <string name="settings_change_pwd_mismatch_inline">Hasła nie są zgodne</string>
+    <string name="settings_change_pwd_too_short">Nowe hasło musi mieć co najmniej 8 znaków.</string>
+    <string name="settings_change_pwd_mismatch">Hasła nie są zgodne.</string>
+    <string name="settings_change_pwd_same_as_current">Nowe hasło musi różnić się od aktualnego.</string>
+    <string name="settings_change_pwd_wrong_current">Nieprawidłowe aktualne hasło.</string>
+    <string name="settings_change_pwd_button">Zmień hasło</string>
+    <string name="settings_change_pwd_success_title">Hasło zmienione</string>
+    <string name="settings_change_pwd_success_text">Twoje hasło główne zostało pomyślnie zaktualizowane.</string>
+    <string name="settings_change_pwd_biometric_reset">Odblokowanie biometryczne zostało anulowane i wyłączone. Możesz je ponownie włączyć w Ustawieniach.</string>
+    <string name="msg_exported">✓ Wyeksportowano %1$d wpisów pomyślnie.</string>
+    <string name="msg_export_failed">Eksport nieudany: %1$s</string>
+    <string name="msg_imported">✓ Zaimportowano %1$d wpisów.</string>
+    <string name="msg_import_failed">Import nieudany: %1$s</string>
+    <string name="msg_auth_wrong_password">Nieprawidłowe hasło. Spróbuj ponownie.</string>
+    <string name="msg_auth_reenter_password">Wprowadź hasło główne, aby wznowić sesję.</string>
+    <string name="msg_auth_session_expired">Sesja wygasła. Wprowadź hasło główne.</string>
+    <string name="msg_totp_added">✓ Dodano wpis uwierzytelniający: %1$s</string>
+    <string name="msg_totp_parse_failed">Nie można odczytać kodu QR jako wpisu TOTP.</string>
+
+    <!-- FAB menu -->
+    <string name="fab_menu_open">Otwórz menu</string>
+
+    <!-- Settings – Data section -->
+    <string name="settings_section_data">Dane</string>
+    <string name="settings_export_passwords_title">Eksportuj hasła</string>
+    <string name="settings_export_passwords_subtitle">Zapisz wszystkie hasła do niezaszyfrowanego pliku CSV</string>
+
+    <string name="lock_biometric_icon_desc">Uwierzytelnianie biometryczne</string>
+    <string name="clip_label_totp">Kod TOTP</string>
+
+    <!-- Autofill & Categories -->
+    <string name="autofill_biometric_subtitle">Uwierzytelnij się, aby wypełnić dane logowania</string>
+    <string name="autofill_dialog_text">Wprowadź hasło główne, aby automatycznie uzupełnić dane.</string>
+    <string name="autofill_error_enter_password">Wprowadź hasło</string>
+    <string name="cat_general">Ogólne</string>
+    <string name="cat_work">Praca</string>
+    <string name="cat_social">Społecznościowe</string>
+    <string name="cat_banking">Bankowość</string>
+    <string name="cat_shopping">Zakupy</string>
+    <string name="add_totp_digits_label">%1$d cyfry</string>
+
+    <!-- Biometric enrolment -->
+    <string name="settings_biometric_enrol_title">Włącz odblokowywanie biometryczne</string>
+    <string name="settings_biometric_enrol_subtitle">Zeskanuj odcisk palca, aby zapisać dostęp biometryczny</string>
+    <string name="msg_auth_biometric_setup_required">Odblokowywanie biometryczne musi zostać ponownie włączone w ustawieniach</string>
+    <string name="auth_search_placeholder">Szukaj kont…</string>
+
+    <!-- About screen -->
+    <string name="about_title">O aplikacji</string>
+    <string name="about_app_name">Onedroid Keychain</string>
+    <string name="about_version">Wersja 1.0.0</string>
+    <string name="about_author">autor: DawidGGs</string>
+    <string name="about_description">Onedroid Keychain to lokalny, działający offline menedżer haseł i aplikacja do uwierzytelniania TOTP. Twój skarbiec nigdy nie opuszcza urządzenia — wszystko jest szyfrowane za pomocą AES-256-GCM przez SQLCipher, z kluczami pochodnymi PBKDF2-SHA256 powiązanymi z konkretną instalacją.</string>
+    <string name="about_features_title">Funkcje</string>
+    <string name="about_feature_encryption">Skarbiec szyfrowany AES-256-GCM przez SQLCipher</string>
+    <string name="about_feature_biometric">Odblokowywanie biometryczne z Android Keystore</string>
+    <string name="about_feature_totp">Uwierzytelnianie TOTP (RFC 6238)</string>
+    <string name="about_feature_csv">Import i eksport CSV</string>
+    <string name="about_feature_qr">Eksport QR dla kont TOTP</string>
+    <string name="about_feature_screenshot">Ochrona przed zrzutami ekranu</string>
+    <string name="settings_about_button_title">O Onedroid Keychain</string>
+    <string name="settings_about_button_subtitle">Wersja, autor i informacje o aplikacji</string>
+
+    <!-- URL Grouping -->
+    <string name="group_accounts_count">%1$d kont</string>
+    <string name="group_urls_count">%1$d adresów URL</string>
+
+    <!-- Autofill save / update bottom sheet -->
+    <string name="autofill_save_title_new">Zapisać hasło?</string>
+    <string name="autofill_save_title_update">Zaktualizować hasło?</string>
+    <string name="autofill_save_field_title">Tytuł</string>
+    <string name="autofill_save_field_username">Nazwa użytkownika</string>
+    <string name="autofill_save_button_save">Zapisz</string>
+    <string name="autofill_save_button_update">Zaktualizuj</string>
+
+    <!-- Passkey linked badge -->
+    <string name="passkey_linked_badge">Klucz dostępu powiązany z tym kontem</string>
+
+    <!-- Bottom Navigation - Klucze dostępu -->
+    <string name="nav_passkeys">Klucze dostępu</string>
+
+    <!-- Passkey List -->
+    <string name="passkey_list_empty_title">Brak kluczy dostępu</string>
+    <string name="passkey_list_empty_subtitle">Klucze dostępu są tworzone automatycznie podczas logowania na stronach, które je obsługują</string>
+    <string name="passkey_requires_android14">Wymagany Android 14+</string>
+    <string name="passkey_requires_android14_desc">Funkcja dostawcy kluczy dostępu jest dostępna na Androidzie 14 (API 34) i nowszym. Na starszych wersjach możesz przeglądać tę zakładkę, ale integracja systemowa nie będzie aktywna.</string>
+    <string name="passkey_unlock_to_use">Odblokuj Onedroid Keychain, aby użyć kluczy dostępu</string>
+    <string name="passkey_delete_title">Usunąć klucz dostępu?</string>
+    <string name="passkey_delete_text">Usunąć klucz dostępu dla \"%1$s\" w \"%2$s\"? Klucz prywatny zostanie również usunięty z Keystore. Tej operacji nie można cofnąć.</string>
+    <string name="passkey_rp_id">Strona</string>
+    <string name="passkey_user_handle">Identyfikator użytkownika</string>
+    <string name="passkey_last_used">Ostatnio użyty</string>
+    <string name="passkey_sign_count">Liczba logowań</string>
+    <string name="passkey_created">Utworzono</string>
+    <string name="passkey_never_used">Nigdy</string>
+
+    <!-- Passkey biometric prompts -->
+    <string name="passkey_create_biometric_title">Utwórz klucz dostępu</string>
+    <string name="passkey_create_biometric_subtitle">Uwierzytelnij się, aby utworzyć i zapisać ten klucz dostępu</string>
+    <string name="passkey_use_biometric_title">Użyj klucza dostępu</string>
+    <string name="passkey_use_biometric_subtitle">Uwierzytelnij się, aby zalogować się kluczem dostępu</string>
+
+    <!-- Security Checkup -->
+    <string name="action_security_checkup">Kontrola bezpieczeństwa</string>
+    <string name="security_checkup_title">Kontrola bezpieczeństwa</string>
+    <string name="security_checkup_all_good_title">Wszystko w porządku!</string>
+    <string name="security_checkup_all_good_subtitle">Nie znaleziono problemów bezpieczeństwa w Twoim skarbcu.</string>
+    <string name="security_checkup_issues_title">Znaleziono %1$d problem(y)</string>
+    <string name="security_checkup_issues_breakdown">%1$d grupa/y ponownie użytych haseł · %2$d słabe hasła</string>
+    <string name="security_checkup_section_reused">Ponownie używane hasła</string>
+    <string name="security_checkup_section_reused_desc">Te konta współdzielą to samo hasło. Używaj unikalnego hasła dla każdego serwisu.</string>
+    <string name="security_checkup_section_weak">Słabe hasła</string>
+    <string name="security_checkup_section_weak_desc">Te hasła są zbyt krótkie. Rozważ zaktualizowanie ich na mocniejsze.</string>
+    <string name="security_checkup_reused_in">Hasło używane w %1$d kontach</string>
+    <string name="security_checkup_go_to_service">Przejdź do serwisu</string>
+    <string name="security_checkup_weak_length">Tylko %1$d znaków — za krótkie</string>
+    <string name="pass_list_bulk_delete_text">Usunąć %1$d zaznaczone hasła? Tej operacji nie można cofnąć.</string>
+    <string name="settings_section_appearance">Wygląd</string>
+    <string name="settings_theme_title">Motyw</string>
+    <string name="settings_theme_system">Systemowy</string>
+    <string name="settings_theme_light">Jasny</string>
+    <string name="settings_theme_dark">Ciemny</string>
+</resources>
